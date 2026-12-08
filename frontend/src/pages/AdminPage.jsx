@@ -96,7 +96,7 @@ export default function AdminPage() {
             <RefreshCw className="w-3.5 h-3.5" /> Refresh
           </button>
           <a
-            href="http://localhost:8080/swagger-ui.html"
+            href={`${(import.meta.env.VITE_API_URL || 'http://localhost:8080/api').replace(/\/api\/?$/, '')}/swagger-ui.html`}
             target="_blank"
             rel="noreferrer"
             className="btn-primary py-2 px-3 text-xs"
